@@ -1,0 +1,46 @@
+HINWEIS 11.12.2026: index.html ist jetzt OHNE Video (nur Fotos). Die Videos gehören nur zu index-mit-video.html.
+
+VIDEOS (nur index-mit-video.html): alle von Mixkit, Lizenz laut jeweiliger Videoseite (geprüft 11.12.2026): „Mixkit Stock Video Free License“
+(NICHT die „Restricted License“, die mehrere andere passende Clips haben, z. B. 47286 Villa, 21226 Architekt, 13324 Pläne).
+Kostenlos, auch kommerziell, keine Namensnennung nötig. Nicht erlaubt: Videos als eigene Dateien weiterverbreiten/verkaufen.
+Lizenztext: https://mixkit.co/license/#videoFree   Seiten: https://mixkit.co/free-stock-video/<slug>-<ID>/
+
+Hero (laufen nacheinander, Überblendung per JS; *-720 = Handy-Version, Original 720p von Mixkit;
+1080er mit macOS avconvert Preset1920x1080 neu kodiert, ohne Ton):
+hero-1.mp4 / hero-1-720.mp4   3090   modern-living-room-with-wooden-furniture   (Glas-Schiebetüren, Holzmöbel, 10 s)
+hero-2.mp4 / hero-2-720.mp4   43033  interior-view-of-a-spacious-modern-kitchen (Küche, 13 s; Küchenmaschine im Bild, Marke nicht lesbar)
+hero-3.mp4 / hero-3-720.mp4   3110   minimalist-room-with-gray-sofa             (Wohnzimmer, 13 s)
+img/poster.jpg = Standbild aus hero-1.
+
+Hands-on-Bereich (720p, mit avconvert auf ca. 10 s gekürzt):
+hands-1.mp4   1439   pointing-to-blueprints                          (Hand zeigt auf Bauplan)
+hands-2.mp4   1459   construction-workers-at-a-house-under-construction (Rohbau, Holzrahmen, Person von hinten)
+hands-3.mp4   776    carpenter-sanding-a-piece-of-lumber            (Schleifen, ab Sekunde 4)
+img/hands-poster.jpg = Standbild aus hands-1.
+Personen in hands-2/hands-3 nicht als eigenes Team ausgeben (Stockmaterial).
+
+FOTOS: Unsplash (https://unsplash.com/license), normale „photo-“-Adressen, keine Unsplash+-Bilder („premium_photo-“).
+Quelle jeweils https://images.unsplash.com/photo-<ID>
+Fotografen-Namen konnten nicht automatisch abgefragt werden: vor einer Veröffentlichung jede Fotoseite einmal öffnen
+und prüfen, dass dort „Free to use under the Unsplash License“ steht.
+kitchen.jpg    1600585152220-90363fe7e115  (weiße Küche, Kochinsel, Holzhocker)
+bath.jpg       1584622650111-993a426fbf0a  (Bad mit Glasdusche, Holzboden)
+remodel.jpg    1600607687939-ce8a6c25118c  (offener Wohnraum, Holzwand)
+doors.jpg      1600566753151-384129cf4e3e  (Wohnzimmer mit Glastüren zum Pool)
+adu.jpg        1600047509807-ba8f99d2cdde  (modernes Haus, Holzfassade)
+sell.jpg       1600210492493-0946911123ea  (heller Wohnraum mit großen Fenstern)
+band.jpg       1600585154340-be6161a56a0c  (modernes Haus in der Dämmerung, auch in meraki-landscapes)
+g-pool.jpg     1613490493576-7fde63acd811  (modernes Haus mit Pool)
+g-kitchen.jpg  1588854337236-6889d631faa8  (dunkle Küche, Marmorinsel)
+g-bath.jpg     1600566752355-35792bedcfea  (dunkles Bad, freistehende Wanne)
+g-white.jpg    1507089947368-19c1da9775ae  (weiße Küche, Pendelleuchten)
+hero.jpg / hero-m.jpg  1600566753086-00f18fb6b3ea  (Wohnraum mit Holztreppe, Hero)
+plan.jpg       1503387762-592deb58ef4e     (Hand zeichnet Bauplan, Hands-on „Plan“)
+build.jpg      1589939705384-5185137a7f0f  (Handwerker sägt Holz, Hands-on „Build“; Person nicht als eigenes Team ausgeben)
+finish.jpg     1600573472550-8090b5e0745e  (fertiger Raum, Glas und Pool, Hands-on „Finish“)
+g-tub.jpg      1507652313519-d4e9174996dd  (Steinwanne, ruhiges Bad)
+
+Hinweis: Stockfotos/-video, keine Arbeiten der Firma. Für die echte Seite durch deren eigene Projektfotos ersetzen (mit Zustimmung).
+Texte: von der Startseite / About-Seite der Originalseite übernommen bzw. leicht gekürzt (11.12.2026), Firmenname durch „Company“ ersetzt.
+Kundenstimmen sind die echten Zitate von der Originalseite (gekürzt), E-Mail als Platzhalter info@company.com.
+Schrift: Barlow Condensed / Inter (SIL OFL), lokal in fonts/.
